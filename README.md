@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mygamedevtools/design-system/releases/latest"><img src="https://img.shields.io/github/v/release/mygamedevtools/design-system?sort=semver&color=E4572E" alt="Latest release"></a>
+  <a href="https://github.com/mygamedevtools/design-system/releases/latest"><img src="https://img.shields.io/github/v/release/mygamedevtools/design-system?sort=semver&color=29A19C" alt="Latest release"></a>
 </p>
 
 The shared look for every My Gamedev Tools package: docs sites, store pages, and the runtime UI in
